@@ -6,4 +6,4 @@ Status: Active
 Student ID: 102
 Name: Student Two
 Department: Computer Science
-Status: Active
+Status: InActive
