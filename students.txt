@@ -1,0 +1,4 @@
+Student ID: 101
+Name: Student One
+Department: Computer Science
+Status: Active
